@@ -1,0 +1,3 @@
+# Mini SO de Controle: estacionamento
+capacidade = 2
+intervalo_ms = 500

@@ -1,0 +1,25 @@
+Mini SO de Controle | Estacionamento
+
+1 Entrada | 2 Saída | 3 Estado | 0 Encerrar
+> Estado atual | Ocupadas: 0/2 | Livres: 2 | Amostras do monitor: 0
+
+1 Entrada | 2 Saída | 3 Estado | 0 Encerrar
+> Cancela liberada: entrada registrada | Ocupadas: 1/2 | Livres: 1
+
+1 Entrada | 2 Saída | 3 Estado | 0 Encerrar
+> Cancela liberada: entrada registrada | Ocupadas: 2/2 | Livres: 0
+
+1 Entrada | 2 Saída | 3 Estado | 0 Encerrar
+> Cancela fechada: estacionamento cheio | Ocupadas: 2/2 | Livres: 0
+
+1 Entrada | 2 Saída | 3 Estado | 0 Encerrar
+> Comando inválido. Use 0, 1, 2 ou 3 | Ocupadas: 2/2 | Livres: 0
+
+1 Entrada | 2 Saída | 3 Estado | 0 Encerrar
+> Cancela liberada: saída registrada | Ocupadas: 1/2 | Livres: 1
+
+1 Entrada | 2 Saída | 3 Estado | 0 Encerrar
+> Estado atual | Ocupadas: 1/2 | Livres: 1 | Amostras do monitor: 2
+
+1 Entrada | 2 Saída | 3 Estado | 0 Encerrar
+> Sistema encerrado. Registros gravados.
